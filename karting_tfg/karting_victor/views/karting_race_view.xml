@@ -1,0 +1,76 @@
+<odoo>
+    <record id="view_karting_race_form" model="ir.ui.view">
+        <field name="name">karting.race.form</field>
+        <field name="model">karting.race</field>
+        <field name="arch" type="xml">
+            <form string="Race">
+                <header>
+                    <button name="action_view_sales" type="object" string="Ver Ventas" class="btn-secondary"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name" string="Race Name" readonly="1"/>
+                        <field name="circuit_id" string="Circuit"/>
+                        <field name="date" string="Date"/>
+                        <field name="mode" string="Mode"/>
+                        <field name="notes" string="Notes"/>
+                        <field name="participant_line_ids">
+                            <tree editable="bottom">
+                                <field name="participant_id"/>
+                                <field name="kart_number"/>
+                                <field name="time"/>
+                            </tree>
+                        </field>
+                        <button name="action_print_report" type="object" string="Imprimir Reporte"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    
+    <record id="view_karting_race_tree" model="ir.ui.view">
+        <field name="name">view_karting_race.tree</field>
+        <field name="model">karting.race</field>
+        <field name="arch" type="xml">
+            <tree string="">
+                <field name="name" string="Race Name"/>
+                <field name="date" string="Date"/>
+                <field name="mode" string="Mode"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_karting_race_kanban" model="ir.ui.view">
+    <field name="name">karting.race.kanban</field>
+    <field name="model">karting.race</field>
+    <field name="arch" type="xml">
+        <kanban>
+            <field name="name"/>
+            <field name="date"/>
+            <field name="mode"/>
+            <field name="participant_count"/>
+            <templates>
+                <t t-name="kanban-box">
+                    <div>
+                        <strong><field name="name"/></strong><br/>
+                        <field name="date"/><br/>
+                        <field name="mode"/><br/>
+                        <span>Participantes: <field name="participant_count"/></span>
+                    </div>
+                </t>
+            </templates>
+        </kanban>
+    </field>
+</record>
+
+    <record model ="ir.actions.act_window" id="action_karting_race">
+        <field name="name">Karting Race</field>
+        <field name="res_model">karting.race</field>
+        <field name="view_mode">tree,form,kanban</field>
+        <field name="view_id" ref="view_karting_race_tree"/>
+    </record>
+
+<menuitem name="Karting" id="karting_menu_root"/>
+    <menuitem name="Karting Race" id="karting_menu_race" parent="karting_menu_root" action="action_karting_race"/>
+
+</odoo>

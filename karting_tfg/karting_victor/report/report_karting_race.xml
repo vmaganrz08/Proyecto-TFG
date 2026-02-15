@@ -1,0 +1,18 @@
+<odoo>
+    <report
+        id="report_competition"
+        model="karting.race"
+        string="Competition Report"
+        report_type="qweb-pdf"
+        name="karting_javi_victor.report_competition_template"
+        file="karting_javi_victor.report_competition_template"
+    />
+    <report
+        id="report_training"
+        model="karting.race"
+        string="Training Report"
+        report_type="qweb-pdf"
+        name="karting_javi_victor.report_training_template"
+        file="karting_javi_victor.report_training_template"
+    />
+</odoo>

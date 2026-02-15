@@ -1,0 +1,57 @@
+<odoo>
+    <record id="view_karting_sale_tree" model="ir.ui.view">
+        <field name="name">karting.sale.tree</field>
+        <field name="model">karting.sale</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="customer_id"/>
+                <field name="race_id"/>
+                <field name="circuit_id"/>
+                <field name="mode"/>
+                <field name="date"/>
+                <field name="amount"/>
+                <field name="state"/>
+                <field name="payment_date"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_karting_sale_form" model="ir.ui.view">
+        <field name="name">karting.sale.form</field>
+        <field name="model">karting.sale</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <field name="state" widget="statusbar"/>
+                    <field name="date"/>
+                    <button name="action_mark_paid" type="object" string="Marcar como Pagado"/>
+                    <button name="action_mark_cancel" type="object" string="Cancelar"/>
+                    <button name="action_mark_draft" type="object" string="Volver a Borrador"/>
+                    <button name="print_report" type="object" string="Imprimir Ticket" class="btn-primary" context="{'report_type': 'qweb-pdf'}"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name" readonly="1"/>
+                        <field name="customer_id"/>
+                        <field name="race_id"/>
+                        <field name="circuit_id"/>
+                        <field name="mode"/>
+                        <field name="amount"/>
+                        <field name="payment_date"/>
+                        <field name="payment_method"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_karting_sale" model="ir.actions.act_window">
+        <field name="name">Karting Sale</field>
+        <field name="res_model">karting.sale</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <menuitem id="menu_karting_sale_root" name="Karting Sale" parent="karting_menu_root"/>
+    <menuitem id="menu_karting_sale" name="Sales" parent="menu_karting_sale_root" action="action_karting_sale"/>
+</odoo>

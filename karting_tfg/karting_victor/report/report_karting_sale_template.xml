@@ -1,0 +1,15 @@
+<odoo>
+    <template id="report_karting_sale_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="sale">
+                <h2>Ticket de Venta de Tanda</h2>
+                <p><strong>Reserva:</strong> <t t-esc="sale.name"/></p>
+                <p><strong>Cliente:</strong> <t t-esc="sale.customer_id.name"/></p>
+                <p><strong>Tanda:</strong> <t t-esc="sale.race_id.name"/></p>
+                <p><strong>Fecha:</strong> <t t-esc="sale.date"/></p>
+                <p><strong>Importe:</strong> <t t-esc="sale.amount"/> €</p>
+                <p><strong>Estado:</strong> <t t-esc="sale.state"/></p>
+            </t>
+        </t>
+    </template>
+</odoo>

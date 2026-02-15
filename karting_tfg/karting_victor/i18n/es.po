@@ -1,0 +1,544 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* karting_javi_victor
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0-20250428\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-11 13:48+0000\n"
+"PO-Revision-Date: 2025-06-11 13:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: karting_javi_victor
+#: model:ir.actions.report,print_report_name:karting_javi_victor.action_report_karting_sale
+msgid "'Venta_' + object.name"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "<strong>Best Overall Time:</strong>"
+msgstr "Mejor Tiempo: "
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "<strong>Circuit:</strong>"
+msgstr "Circuito: "
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "<strong>Cliente:</strong>"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "<strong>Date:</strong>"
+msgstr "Fecha: "
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "<strong>Estado:</strong>"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "<strong>Fecha:</strong>"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "<strong>Importe:</strong>"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "<strong>Mode:</strong>"
+msgstr "Modo: "
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "<strong>Notes:</strong>"
+msgstr "Notas: "
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "<strong>Reserva:</strong>"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "<strong>Tanda:</strong>"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+msgid "<strong>Winner:</strong>"
+msgstr "Ganador: "
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__age
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_tree
+msgid "Age"
+msgstr "Edad"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__amount
+msgid "Amount"
+msgstr "Precio"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__best_time
+msgid "Best Time"
+msgstr "Mejor Tiempo"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_sale__state__draft
+msgid "Borrador"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_sale__state__cancel
+msgid "Cancelado"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_sale_form
+msgid "Cancelar"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__circuit_id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__circuit_id
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+msgid "Circuit"
+msgstr "Circuito"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "Circuit Name"
+msgstr "Nombre del Circuito"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__circuit_times_ids
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+msgid "Circuit Times"
+msgstr "Tiempos del Circuito"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__circuit_id
+msgid "Circuito"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__city
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "City"
+msgstr "Pais"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_race__mode__competition
+msgid "Competition"
+msgstr "Competicion"
+
+#. module: karting_javi_victor
+#: model:ir.actions.report,name:karting_javi_victor.report_competition
+msgid "Competition Report"
+msgstr "Informe de Competicion"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+msgid "Competition Report:"
+msgstr "Informe de Competicion:"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__country
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "Country"
+msgstr "Ciudad"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__create_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__create_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__create_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__create_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__create_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__create_uid
+msgid "Created by"
+msgstr "Creado por:"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__create_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__create_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__create_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__create_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__create_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__create_date
+msgid "Created on"
+msgstr "Creado en:"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__customer_id
+msgid "Customer"
+msgstr "Participante"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__date
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_tree
+msgid "Date"
+msgstr "Fecha"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__display_name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__display_name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__display_name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__display_name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__display_name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__display_name
+msgid "Display Name"
+msgstr "Nombre"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_sale__payment_method__cash
+msgid "Efectivo"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__email
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_tree
+msgid "Email"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__payment_date
+msgid "Fecha de Pago"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__id
+msgid "ID"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+msgid "Imprimir Reporte"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_sale_form
+msgid "Imprimir Ticket"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "Kart"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__kart_number
+msgid "Kart Number"
+msgstr "Nº Kart"
+
+#. module: karting_javi_victor
+#: model:ir.ui.menu,name:karting_javi_victor.karting_menu_root
+msgid "Karting"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.actions.act_window,name:karting_javi_victor.action_karting_circuit
+#: model:ir.model,name:karting_javi_victor.model_karting_circuit
+#: model:ir.ui.menu,name:karting_javi_victor.karting_menu_circuit
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "Karting Circuit"
+msgstr "Circuito"
+
+#. module: karting_javi_victor
+#: model:ir.actions.act_window,name:karting_javi_victor.action_karting_participant
+#: model:ir.ui.menu,name:karting_javi_victor.karting_menu_participant
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_tree
+msgid "Karting Participant"
+msgstr "Participante"
+
+#. module: karting_javi_victor
+#: model:ir.actions.act_window,name:karting_javi_victor.action_karting_race
+#: model:ir.ui.menu,name:karting_javi_victor.karting_menu_race
+msgid "Karting Race"
+msgstr "Carrera"
+
+#. module: karting_javi_victor
+#: model:ir.actions.act_window,name:karting_javi_victor.action_karting_sale
+#: model:ir.ui.menu,name:karting_javi_victor.menu_karting_sale_root
+msgid "Karting Sale"
+msgstr "Venta"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit____last_update
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant____last_update
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit____last_update
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race____last_update
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant____last_update
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__write_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__write_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__write_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__write_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__write_uid
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__write_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__write_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__write_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__write_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__write_date
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__length
+msgid "Length"
+msgstr "Longuitud"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "Length (meters)"
+msgstr "Longuitud (metros)"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_sale_form
+msgid "Marcar como Pagado"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "Mejor vuelta"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__mode
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_tree
+msgid "Mode"
+msgstr "Modo"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__mode
+msgid "Modo de Tanda"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__name
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__name
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "Name"
+msgstr "Nombre"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__nationality
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_tree
+msgid "Nationality"
+msgstr "Nacionalidad"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__notes
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__notes
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+msgid "Notes"
+msgstr "Notas"
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "Number of Turns"
+msgstr "Nº Curvas"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__participant_count
+msgid "Nº Participantes"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "NºVueltas"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_sale__state__paid
+msgid "Pagado"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model,name:karting_javi_victor.model_karting_participant
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant_circuit__participant_id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__participant_id
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+msgid "Participant"
+msgstr "Participante"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__participant_count
+msgid "Participant Count"
+msgstr "Nº Participantes"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_tree
+msgid "Participant Name"
+msgstr "Nombre Participante"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__participant_times_ids
+msgid "Participant Times"
+msgstr "Tiempo Participante"
+
+#. module: karting_javi_victor
+#: model:ir.model,name:karting_javi_victor.model_karting_participant_circuit
+msgid "Participant-Circuit Relation"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_kanban
+msgid "Participantes:"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race__participant_line_ids
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_competition_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_tree
+msgid "Participants"
+msgstr "Participantes"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_circuit_form
+msgid "Participants and Times"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__payment_method
+msgid "Payment Method"
+msgstr "Método de Pago"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_participant__phone
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_participant_tree
+msgid "Phone"
+msgstr "Telefono"
+
+#. module: karting_javi_victor
+#: model:ir.model,name:karting_javi_victor.model_karting_race
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__race_id
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__race_id
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+msgid "Race"
+msgstr "Carrera"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_tree
+msgid "Race Name"
+msgstr "Nombre de la Carrera"
+
+#. module: karting_javi_victor
+#: model:ir.model,name:karting_javi_victor.model_karting_race_participant
+msgid "Race Participant"
+msgstr "Participante"
+
+#. module: karting_javi_victor
+#: model:ir.ui.menu,name:karting_javi_victor.menu_karting_sale
+msgid "Sales"
+msgstr "Ventas"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_sale__state
+msgid "State"
+msgstr "Estado"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_sale__payment_method__card
+msgid "Tarjeta"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.actions.report,name:karting_javi_victor.action_report_karting_sale
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_karting_sale_template
+msgid "Ticket de Venta de Tanda"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_race_participant__time
+msgid "Time (seconds)"
+msgstr "Tiempo (segundos)"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields.selection,name:karting_javi_victor.selection__karting_race__mode__training
+msgid "Training"
+msgstr "Entrenamiento"
+
+#. module: karting_javi_victor
+#: model:ir.actions.report,name:karting_javi_victor.report_training
+msgid "Training Report"
+msgstr "Informe Entrenamiento"
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.report_training_template
+msgid "Training Report:"
+msgstr "Informe Entrenamiento"
+
+#. module: karting_javi_victor
+#: model:ir.model.fields,field_description:karting_javi_victor.field_karting_circuit__turns
+msgid "Turns"
+msgstr "Curvas"
+
+#. module: karting_javi_victor
+#: model:ir.model,name:karting_javi_victor.model_karting_sale
+msgid "Venta de Tanda"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_race_form
+msgid "Ver Ventas"
+msgstr ""
+
+#. module: karting_javi_victor
+#: model_terms:ir.ui.view,arch_db:karting_javi_victor.view_karting_sale_form
+msgid "Volver a Borrador"
+msgstr ""

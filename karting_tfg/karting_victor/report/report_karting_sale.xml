@@ -1,0 +1,11 @@
+<odoo>
+    <report
+        id="action_report_karting_sale"
+        model="karting.sale"
+        string="Ticket de Venta de Tanda"
+        report_type="qweb-pdf"
+        name="karting_javi_victor.report_karting_sale_template"
+        file="karting_javi_victor.report_karting_sale_template"
+        print_report_name="'Venta_' + object.name"
+    />
+</odoo>

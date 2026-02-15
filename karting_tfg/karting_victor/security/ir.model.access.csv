@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_karting_circuit,karting.circuit,model_karting_circuit,base.group_user,1,1,1,1
+access_karting_participant,karting.participant,model_karting_participant,base.group_user,1,1,1,1
+access_karting_race,karting.race,model_karting_race,base.group_user,1,1,1,1
+access_karting_participant_circuit_user,karting.participant.circuit user,model_karting_participant_circuit,base.group_user,1,1,1,1
+access_karting_race_participant_user,karting.race.participant user,model_karting_race_participant,base.group_user,1,1,1,1
+access_karting_sale_user,karting.sale user,model_karting_sale,base.group_user,1,1,1,1

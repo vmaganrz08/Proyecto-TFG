@@ -1,0 +1,137 @@
+<odoo>
+    <template id="report_competition_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="race">
+                <h2>Competition Report: <t t-esc="race.name"/></h2>
+                <p><strong>Circuit:</strong> <t t-esc="race.circuit_id.name"/></p>
+                <p><strong>Date:</strong> <t t-esc="race.date"/></p>
+                <p><strong>Mode:</strong> <t t-esc="race.mode"/></p>
+                <p><strong>Notes:</strong> <t t-esc="race.notes"/></p>
+                <br/>
+                <h3>Participants</h3>
+                <t t-set="participant_ids" t-value="list(set([line.participant_id.id for line in race.participant_line_ids]))"/>
+                <t t-set="participants" t-value="{}"/>
+                <t t-set="max_laps" t-value="0"/>
+                <t t-foreach="participant_ids" t-as="pid">
+                    <t t-set="lines" t-value="[line for line in race.participant_line_ids if line.participant_id.id == pid]"/>
+                    <t t-set="best_time" t-value="min([line.time for line in lines if line.time], default=None)"/>
+                    <t t-set="participants" t-value="dict(list(participants.items()) + [(pid, {'name': lines[0].participant_id.name if lines else '', 'laps': len(lines), 'lines': lines, 'best_time': best_time})])"/>
+                    <t t-if="len(lines) > max_laps">
+                        <t t-set="max_laps" t-value="len(lines)"/>
+                    </t>
+                </t>
+                <t t-set="participants_list" t-value="list(participants.values())"/>
+                <t t-set="sorted_participants" t-value="sorted(participants_list, key=lambda p: p['best_time'] if p['best_time'] else 999999)"/>
+                <table border="1" width="98%" style="border-collapse: collapse;">
+                    <tr>
+                        <th>Name</th>
+                        <th>Kart</th>
+                        <th>NºVueltas</th>
+                        <t t-foreach="range(1, max_laps+1)" t-as="lap">
+                            <th>V<t t-esc="lap"/></th>
+                        </t>
+                        <th>Mejor vuelta</th>
+                    </tr>
+                    <t t-foreach="sorted_participants" t-as="p">
+                        <tr>
+                            <td><t t-esc="p['name']"/></td>
+                            <td>
+                                <t t-if="p['lines']">
+                                    <t t-esc="p['lines'][0].kart_number"/>
+                                </t>
+                            </td>
+                            <td><t t-esc="p['laps']"/></td>
+                            <t t-foreach="range(0, max_laps)" t-as="i">
+                                <td>
+                                    <t t-if="i &lt; len(p['lines'])">
+                                        <span t-att-style="'color: purple; font-weight: bold;' if p['lines'][i].time == p['best_time'] else ''">
+                                            <t t-esc="p['lines'][i].time"/>
+                                        </span>
+                                    </t>
+                                </td>
+                            </t>
+                            <td style="color: purple; font-weight: bold;"><t t-esc="p['best_time']"/></td>
+                        </tr>
+                    </t>
+                </table>
+                <br/>
+                <t t-if="sorted_participants">
+                    <p>
+                        <strong>Best Overall Time:</strong>
+                        <t t-esc="sorted_participants[0]['name']"/> (<span style="color: purple;"><t t-esc="sorted_participants[0]['best_time']"/></span> s)
+                    </p>
+                    <p>
+                        <strong>Winner:</strong>
+                        <t t-esc="sorted_participants[0]['name']"/>
+                    </p>
+                </t>
+            </t>
+        </t>
+    </template>
+
+    <template id="report_training_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="race">
+                <h2>Training Report: <t t-esc="race.name"/></h2>
+                <p><strong>Circuit:</strong> <t t-esc="race.circuit_id.name"/></p>
+                <p><strong>Date:</strong> <t t-esc="race.date"/></p>
+                <p><strong>Mode:</strong> <t t-esc="race.mode"/></p>
+                <p><strong>Notes:</strong> <t t-esc="race.notes"/></p>
+                <br/>
+                <h3>Participants</h3>
+                <t t-set="participant_ids" t-value="list(set([line.participant_id.id for line in race.participant_line_ids]))"/>
+                <t t-set="participants" t-value="{}"/>
+                <t t-set="max_laps" t-value="0"/>
+                <t t-foreach="participant_ids" t-as="pid">
+                    <t t-set="lines" t-value="[line for line in race.participant_line_ids if line.participant_id.id == pid]"/>
+                    <t t-set="best_time" t-value="min([line.time for line in lines if line.time], default=None)"/>
+                    <t t-set="participants" t-value="dict(list(participants.items()) + [(pid, {'name': lines[0].participant_id.name if lines else '', 'laps': len(lines), 'lines': lines, 'best_time': best_time})])"/>
+                    <t t-if="len(lines) > max_laps">
+                        <t t-set="max_laps" t-value="len(lines)"/>
+                    </t>
+                </t>
+                <t t-set="participants_list" t-value="list(participants.values())"/>
+                <t t-set="sorted_participants" t-value="sorted(participants_list, key=lambda p: p['best_time'] if p['best_time'] else 999999)"/>
+                <table border="1" width="98%" style="border-collapse: collapse;">
+                    <tr>
+                        <th>Name</th>
+                        <th>Kart</th>
+                        <th>NºVueltas</th>
+                        <t t-foreach="range(1, max_laps+1)" t-as="lap">
+                            <th>V<t t-esc="lap"/></th>
+                        </t>
+                        <th>Mejor vuelta</th>
+                    </tr>
+                    <t t-foreach="sorted_participants" t-as="p">
+                        <tr>
+                            <td><t t-esc="p['name']"/></td>
+                            <td>
+                                <t t-if="p['lines']">
+                                    <t t-esc="p['lines'][0].kart_number"/>
+                                </t>
+                            </td>
+                            <td><t t-esc="p['laps']"/></td>
+                            <t t-foreach="range(0, max_laps)" t-as="i">
+                                <td>
+                                    <t t-if="i &lt; len(p['lines'])">
+                                        <span t-att-style="'color: purple; font-weight: bold;' if p['lines'][i].time == p['best_time'] else ''">
+                                            <t t-esc="p['lines'][i].time"/>
+                                        </span>
+                                    </t>
+                                </td>
+                            </t>
+                            <td style="color: purple; font-weight: bold;"><t t-esc="p['best_time']"/></td>
+                        </tr>
+                    </t>
+                </table>
+                <br/>
+                <t t-if="sorted_participants">
+                    <p>
+                        <strong>Best Overall Time:</strong>
+                        <t t-esc="sorted_participants[0]['name']"/> (<span style="color: purple;"><t t-esc="sorted_participants[0]['best_time']"/></span> s)
+                    </p>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

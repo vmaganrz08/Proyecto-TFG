@@ -1,0 +1,9 @@
+<odoo>
+    <record id="seq_karting_sale" model="ir.sequence">
+        <field name="name">Karting Sale Sequence</field>
+        <field name="code">karting.sale</field>
+        <field name="prefix">RESERVE_</field>
+        <field name="padding">1</field>
+        <field name="number_next">1</field>
+    </record>
+</odoo>
